@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="black">#FF000000</color>
+    <color name="white">#FFFFFFFF</color>
+
+    <!-- 自定义食欲橙色主题 -->
+    <color name="primary_orange">#FF7043</color> <!-- 主色 -->
+    <color name="primary_dark_orange">#E64A19</color> <!-- 状态栏深色 -->
+    <color name="accent_yellow">#FFCA28</color> <!-- 强调色 -->
+    <color name="bg_grey">#F5F5F5</color>
+</resources>
