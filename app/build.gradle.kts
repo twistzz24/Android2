@@ -10,7 +10,7 @@ android {
 
     defaultConfig {
         applicationId = "com.luorentao.a202305100126.whattoeat"
-        minSdk = 24
+        minSdk = 26
         targetSdk = 34
         versionCode = 1
         versionName = "1.0"
@@ -53,6 +53,7 @@ dependencies {
 
     // 2. 图片加载库 (Glide) -> 用于展示美食图片
     implementation("com.github.bumptech.glide:glide:4.15.1")
+    implementation(libs.androidx.activity)
 
     // 3. 本地数据库 (Room) -> 用于“日记”
     val roomVersion = "2.5.2"
