@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="utf-8"?>
+<navigation xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:id="@+id/mobile_navigation"
+    app:startDestination="@+id/navigation_decision">
+
+    <fragment
+        android:id="@+id/navigation_decision"
+        android:name="com.luorentao.a202305100126.whattoeat.DecisionFragment"
+        android:label="吃什么"
+        tools:layout="@layout/fragment_decision" />
+
+    <fragment
+        android:id="@+id/navigation_diary"
+        android:name="com.luorentao.a202305100126.whattoeat.DiaryFragment"
+        android:label="日记本"
+        tools:layout="@layout/fragment_diary" />
+
+    <fragment
+        android:id="@+id/navigation_explore"
+        android:name="com.luorentao.a202305100126.whattoeat.ExploreFragment"
+        android:label="探店"
+        tools:layout="@layout/fragment_explore" />
+</navigation>

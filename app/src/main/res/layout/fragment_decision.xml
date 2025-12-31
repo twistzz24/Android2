@@ -1,0 +1,42 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical"
+    android:gravity="center"
+    android:padding="16dp"
+    android:background="#FFF3E0"> <!-- 浅橙色背景 -->
+
+    <TextView
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="今天吃什么？"
+        android:textSize="24sp"
+        android:textStyle="bold"
+        android:textColor="#E65100"
+        android:layout_marginBottom="32dp"/>
+
+    <!-- 引用自定义 View，注意包名要完整 -->
+    <com.luorentao.a202305100126.whattoeat.widget.DecisionWheelView
+        android:id="@+id/decision_wheel"
+        android:layout_width="300dp"
+        android:layout_height="300dp" />
+
+    <Button
+        android:id="@+id/btn_start_spin"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="开始决定！"
+        android:layout_marginTop="48dp"
+        android:backgroundTint="#FF5722"/>
+
+    <TextView
+        android:id="@+id/tv_result"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="点击按钮开始"
+        android:textSize="18sp"
+        android:layout_marginTop="24dp"
+        android:textColor="#5D4037"/>
+
+</LinearLayout>

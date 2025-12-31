@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="utf-8"?>
+<menu xmlns:android="http://schemas.android.com/apk/res/android">
+    <item
+        android:id="@+id/navigation_decision"
+        android:icon="@android:drawable/ic_menu_rotate"
+        android:title="吃什么" /> <!-- 暂时用系统图标，后面可换 -->
+
+    <item
+        android:id="@+id/navigation_diary"
+        android:icon="@android:drawable/ic_menu_edit"
+        android:title="日记本" />
+
+    <item
+        android:id="@+id/navigation_explore"
+        android:icon="@android:drawable/ic_menu_compass"
+        android:title="探店" />
+</menu>
