@@ -5,7 +5,7 @@
     android:orientation="vertical"
     android:gravity="center"
     android:padding="16dp"
-    android:background="#FFF3E0"> <!-- 浅橙色背景 -->
+    android:background="#FFF3E0">
 
     <TextView
         android:layout_width="wrap_content"
@@ -16,7 +16,7 @@
         android:textColor="#E65100"
         android:layout_marginBottom="32dp"/>
 
-    <!-- 引用自定义 View，注意包名要完整 -->
+
     <com.luorentao.a202305100126.whattoeat.widget.DecisionWheelView
         android:id="@+id/decision_wheel"
         android:layout_width="300dp"

@@ -30,10 +30,10 @@ class DecisionFragment : Fragment() {
         btnSpin.setOnClickListener {
             tvResult.text = "正在思考..."
             wheelView.startSpin()
-            btnSpin.isEnabled = false // 防止重复点击
+            btnSpin.isEnabled = false
         }
 
-        // 监听结果回调
+
         wheelView.onDecisionMade = { result ->
             tvResult.text = "决定就是：$result"
             Toast.makeText(context, "吃 $result!", Toast.LENGTH_SHORT).show()
