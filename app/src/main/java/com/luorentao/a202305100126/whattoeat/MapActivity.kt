@@ -68,7 +68,6 @@ class MapActivity : AppCompatActivity() {
         }
     }
 
-    // 处理权限申请结果
     override fun onRequestPermissionsResult(
         requestCode: Int,
         permissions: Array<out String>,
