@@ -38,8 +38,8 @@ class DiaryFragment : Fragment() {
 
         // 初始化 Adapter，传入点击和长按的处理逻辑
         adapter = DiaryAdapter(
-            onItemClick = { diary -> showEditDialog(diary) },       // 点击 -> 编辑
-            onItemLongClick = { diary -> showDeleteDialog(diary) }  // 长按 -> 删除
+            onItemClick = { diary -> showEditDialog(diary) },
+            onItemLongClick = { diary -> showDeleteDialog(diary) }
         )
 
         val recyclerView = view.findViewById<RecyclerView>(R.id.recycler_view)
