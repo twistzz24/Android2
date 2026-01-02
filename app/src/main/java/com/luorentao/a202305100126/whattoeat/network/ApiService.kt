@@ -13,7 +13,6 @@ interface ApiService {
     @GET("v3/b429188d-346d-426b-9c4c-3914757c2378")
     fun getRecommendations(): Call<List<Restaurant>>
 
-    // 新增：食谱搜索接口
     // TheMealDB 接口: https://www.themealdb.com/api/json/v1/1/filter.php?i=chicken
     @GET
     fun searchRecipes(@Url url: String): Call<RecipeResponse>

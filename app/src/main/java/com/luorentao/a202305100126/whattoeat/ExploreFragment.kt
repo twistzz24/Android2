@@ -44,7 +44,7 @@ class ExploreFragment : Fragment() {
         val adapter = RestaurantAdapter()
         recyclerView.adapter = adapter
 
-        // 1. 创建 Retrofit 实例
+
         val retrofit = Retrofit.Builder()
             .baseUrl("https://run.mocky.io/") // 基础地址
             .addConverterFactory(GsonConverterFactory.create())
