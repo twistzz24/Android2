@@ -1,5 +1,6 @@
 package com.luorentao.a202305100126.whattoeat.data
 
+
 import com.luorentao.a202305100126.whattoeat.data.Diary
 import androidx.lifecycle.LiveData
 import androidx.room.Dao

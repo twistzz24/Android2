@@ -10,7 +10,7 @@ import androidx.recyclerview.widget.RecyclerView
 import com.luorentao.a202305100126.whattoeat.data.Diary
 
 class DiaryAdapter(
-    // 传入两个回调函数
+
     private val onItemClick: (Diary) -> Unit,
     private val onItemLongClick: (Diary) -> Unit
 ) : ListAdapter<Diary, DiaryAdapter.DiaryViewHolder>(DiaryComparator()) {
